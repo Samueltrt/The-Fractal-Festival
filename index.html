@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fractal Core | The Fractal Festival - Ingressos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Estilização da barra de rolagem para manter o visual limpo */
+        ::-webkit-scrollbar { display: none; }
+        html { scroll-behavior: smooth; }
+        
+        /* Efeito de brilho pulsante no botão principal de conversão */
+        @keyframes pulse-glow {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(252, 5, 170, 0.5); }
+            50% { transform: scale(1.03); box-shadow: 0 0 35px rgba(233, 219, 24, 0.651); }
+        }
+        .btn-glow { animation: pulse-glow 2s infinite ease-in-out; }
+    </style>
+</head>
+<body class="bg-black text-white font-sans antialiased selection:bg-emerald-500/30">
+
+    <section class="relative h-screen w-full flex flex-col justify-between p-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://plus.unsplash.com/premium_photo-1667232888271-790bb76c45b0?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cHN5Y2hlZGVsaWMlMjB3YWxscGFwZXJ8ZW58MHx8MHx8fDA%3D" alt="AMA Music Festival" class="w-full h-full object-cover opacity-60 brightness-75">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/80"></div>
+        </div>
+
+        <header class="relative z-10 flex justify-between items-center w-full pt-2">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 rounded-full border-2 border-white/20 bg-black flex items-center justify-center font-black text-xs tracking-widest text-emerald-400 shadow-lg">
+                    FC
+                </div>
+                <span class="font-black text-sm tracking-widest uppercase">Fractal Core</span>
+            </div>
+            <div class="flex gap-4 text-lg text-gray-300">
+                <a href="https://www.instagram.com/ama.producoes" target="_blank" class="hover:text-emerald-400 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-emerald-400 transition"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#" class="hover:text-emerald-400 transition"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </header>
+
+        <div class="relative z-10 flex flex-col items-center text-center my-auto gap-4 max-w-md mx-auto w-full">
+            <span class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full backdrop-blur-md">
+                <i class="fa-solid fa-fire mr-1 animate-pulse"></i> Últimos bilhetes do lote atual
+            </span>
+            <h1 class="text-3xl sm:text-4xl font-black uppercase tracking-tighter leading-none bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+                THE FRACTAL FESTIVAL 
+            </h1>
+            
+            <div class="flex items-center justify-center gap-3 my-2 bg-black/40 p-4 rounded-2xl border border-white/10 backdrop-blur-md w-full shadow-[0_0_15px_rgba(0,255,163,0.1)] transition hover:border-emerald-500/50">
+                <i class="fa-regular fa-calendar-days text-emerald-400 text-xl"></i>
+                <span class="text-lg sm:text-xl font-black text-emerald-400 uppercase tracking-widest">18 de Outubro de 2026</span>
+            </div>
+
+            <div class="relative z-10 w-full max-w-md mx-auto flex flex-col items-center gap-4 pb-4">
+                <button onclick="openCheckout()" class="btn-glow w-full bg-gradient-to-r from-emerald-400 to-teal-500 text-black font-black text-base uppercase tracking-wider py-4 rounded-xl shadow-lg transition transform active:scale-95 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-ticket text-lg"></i> Comprar Ingresso
+                </button>
+                <a href="#manifesto" class="text-xs text-gray-400 hover:text-white flex flex-col items-center gap-1 transition tracking-wide">
+                    Conheça a Fractal Core
+                    <i class="fa-solid fa-chevron-down animate-bounce text-emerald-400 mt-0.5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="manifesto" class="py-16 px-6 max-w-md mx-auto border-t border-white/5">
+        <div class="flex items-center gap-2 mb-4 justify-center">
+            <div class="h-[1px] w-8 bg-emerald-500/50"></div>
+            <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-400">Quem Somos</h2>
+            <div class="h-[1px] w-8 bg-emerald-500/50"></div>
+        </div>
+        <p class="text-center text-xl font-extrabold uppercase tracking-tight mb-4">
+            Mais que festas, construímos experiências memoráveis.
+        </p>
+        <p class="text-center text-gray-400 text-sm leading-relaxed font-medium">
+            A Fractal Core não apenas produz eventos; nós mapeamos o caos e o transformamos em ritmo. Nascemos para elevar a cena eletrônica através de uma curadoria que transita entre a precisão do techno industrial e as geometrias da psicodelia. Nosso sistema de som é nossa ferramenta de construção; a pista, o nosso núcleo. Entre no Fractal Core: onde o som se torna matéria.
+    </section>
+
+    <section class="py-12 px-6 bg-neutral-950 border-t border-white/5">
+        <div class="max-w-md mx-auto">
+            <h3 class="text-sm font-black uppercase tracking-wider mb-6 text-gray-200 border-l-2 border-emerald-400 pl-3">
+                Line-up & Ouça o Som
+            </h3>
+            
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-3 flex flex-col gap-3 relative group">
+                    <img src="https://yt3.googleusercontent.com/l97WxUUgKtMRPjSQjPhwgVYlpgh_Te8TcR5n1qWDJg6msrKIT_gjVzluqjzn0A1sSF7FXp7y=s900-c-k-c0x00ffffff-no-rj" alt="DJ Liu" class="w-full h-32 object-cover rounded-xl grayscale group-hover:grayscale-0 transition duration-300">
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-100 truncate">Aura Vortex</h4>
+                        <span class="text-[10px] text-emerald-400 font-bold uppercase">Mainstage</span>
+                    </div>
+                    <button onclick="previewAudio(this, 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3')" class="absolute bottom-12 right-5 w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center shadow-lg transform translate-y-2 opacity-90 transition active:scale-90">
+                        <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                    </button>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-3 flex flex-col gap-3 relative group">
+                    <img src="https://yt3.googleusercontent.com/YDIXltsGNz-BQctD9akvjxEbFHr0RyyPV8sTn-kWNm__zZPtK7HQdb0IP0Z9Kwx5Q-HZFWFT1A=s900-c-k-c0x00ffffff-no-rj" alt="DJ Bhaskar" class="w-full h-32 object-cover rounded-xl grayscale group-hover:grayscale-0 transition duration-300">
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-100 truncate">Blazer</h4>
+                        <span class="text-[10px] text-emerald-400 font-bold uppercase">Mainstage</span>
+                    </div>
+                    <button onclick="previewAudio(this, 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3')" class="absolute bottom-12 right-5 w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center shadow-lg transform translate-y-2 opacity-90 transition active:scale-90">
+                        <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                    </button>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-3 flex flex-col gap-3 relative group">
+                    <img src="https://i.scdn.co/image/ab6761610000e5eb3c9934eaaa43cd2d7653c6b5" alt="PRISMA" class="w-full h-32 object-cover rounded-xl grayscale group-hover:grayscale-0 transition duration-300">
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-100 truncate">Vegas</h4>
+                        <span class="text-[10px] text-emerald-400 font-bold uppercase">Psy Trance</span>
+                    </div>
+                    <button onclick="previewAudio(this, 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3')" class="absolute bottom-12 right-5 w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center shadow-lg transform translate-y-2 opacity-90 transition active:scale-90">
+                        <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                    </button>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-3 flex flex-col gap-3 relative group">
+                    <img src="https://api.wegoout.com.br/images/artists/923/full_astrix.jpg" alt="Mila Journée" class="w-full h-32 object-cover rounded-xl grayscale group-hover:grayscale-0 transition duration-300">
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-100 truncate">Astrix</h4>
+                        <span class="text-[10px] text-emerald-400 font-bold uppercase">Psychedelic</span>
+                    </div>
+                    <button onclick="previewAudio(this, 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3')" class="absolute bottom-12 right-5 w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center shadow-lg transform translate-y-2 opacity-90 transition active:scale-90">
+                        <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-6 max-w-md mx-auto">
+        <h3 class="text-sm font-black uppercase tracking-wider mb-6 text-gray-200 border-l-2 border-emerald-400 pl-3">
+            Últimas Edições
+            <span class="block text-xs font-normal text-gray-400 mt-1 capitalize">Como é viver uma experiência Fractal</span>
+        </h3>
+        <div class="grid grid-cols-3 gap-2">
+            <img src="https://i.ytimg.com/vi/q3jQoAeTrRs/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA7fqGe-qQ59kNb-eU5uCySWT_2UQ" class="w-full h-24 object-cover rounded-lg border border-white/5">
+            <img src="https://wallpaperaccess.com/full/1671776.jpg" class="w-full h-24 object-cover rounded-lg border border-white/5">
+            <img src="https://instagram.fmao1-1.fna.fbcdn.net/v/t51.82787-15/653697611_17919865431276473_202871758637151482_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ig_cache_key=Mzg1NDQ5MDU5ODc1ODI3MTQ4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTAyNC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=CurwgoaTAqcQ7kNvwE0mi3G&_nc_oc=AdoO10aCT4Kt8kJDPgl2HeoB4eDO5slrwbu9Hyr9KfnQIJ3q6A1gIYEbkp-Zj88BRNWryLAEwSP9gIYFflBmg860&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmao1-1.fna&_nc_gid=RazWlu0ZYBSwmZNko6x6eQ&_nc_ss=7a22e&oh=00_Af8yDZjlyi7XT66e0WDMbsVfsAVUGwvxtoLTZ4TR7ZQDlA&oe=6A3E3300" class="w-full h-24 object-cover rounded-lg border border-white/5">
+            <img src="https://cdn6.campograndenews.com.br/uploads/noticias/2024/06/06/2kzzdhg2c84k0.jpg" class="w-full h-24 object-cover rounded-lg border border-white/5 col-span-2">
+            <img src="https://instagram.fmao1-1.fna.fbcdn.net/v/t51.82787-15/649617435_17981225222975856_6356343767836085985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ig_cache_key=Mzg0OTM5NTc2MTY1ODU0MDM3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=ToMhPhRaouIQ7kNvwEVSlmT&_nc_oc=Adq89RoDBRFjCjt0HJL3_jvFS_xSU2tkpW7FaktNvSzwJ8mFYyxJ2LzcLm11DXAyGB6fNWUZ8SSPZnuWLaqIJBjP&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmao1-1.fna&_nc_gid=RazWlu0ZYBSwmZNko6x6eQ&_nc_ss=7a22e&oh=00_Af9f3qczmMhazljMU7pKvfhH0nYZd770AwfjOnRmYjYD1A&oe=6A3E1690" class="w-full h-24 object-cover rounded-lg border border-white/5">
+        </div>
+    </section>
+
+    <section class="py-12 px-6 bg-gradient-to-b from-black to-neutral-950 border-t border-white/5 text-center">
+        <div class="max-w-md mx-auto">
+            <i class="fa-solid fa-bolt text-emerald-400 text-xl mb-2"></i>
+            <h3 class="text-lg font-black uppercase tracking-tight mb-2">Seja parte do Front</h3>
+            <p class="text-xs text-gray-400 mb-6 max-w-xs mx-auto">
+                Inscreva-se e receba informações de eventos futuros.
+            </p>
+            <form onsubmit="handleFormSubmit(event)" class="flex flex-col gap-3">
+                <input type="text" placeholder="Seu nome" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-emerald-400 transition placeholder-gray-500">
+                <input type="email" placeholder="Seu melhor e-mail" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-emerald-400 transition placeholder-gray-500">
+                <button type="submit" class="w-full bg-white text-black font-black text-xs uppercase tracking-wider py-3.5 rounded-xl hover:bg-emerald-400 transition duration-300">
+                    Cadastrar na Lista VIP
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <div id="checkout-modal" class="fixed inset-0 bg-black/90 z-50 backdrop-blur-xl flex items-end sm:items-center justify-center p-0 sm:p-4 opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="bg-neutral-900 border border-white/10 w-full sm:max-w-md rounded-t-3xl sm:rounded-2xl p-6 flex flex-col gap-5 max-h-[90vh] overflow-y-auto transform translate-y-10 transition-transform duration-300">
+            
+            <div class="flex justify-between items-center border-b border-white/5 pb-3">
+                <div>
+                    <h3 class="font-black text-base uppercase tracking-tight text-emerald-400">Garantir Vaga</h3>
+                    <p class="text-[10px] text-gray-400">Selecione seus setores para o evento</p>
+                </div>
+                <button onclick="closeCheckout()" class="w-8 h-8 bg-white/5 rounded-full flex items-center justify-center text-gray-400 hover:text-white transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="flex flex-col gap-3">
+                <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex justify-between items-center">
+                    <div>
+                        <span class="block font-bold text-sm text-gray-100">PISTA</span>
+                        <span class="text-xs text-emerald-400 font-black">R$ 39,90</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button onclick="updateQty('pista', -1)" class="w-7 h-7 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-gray-300">-</button>
+                        <span id="qty-pista" class="text-sm font-bold w-4 text-center">0</span>
+                        <button onclick="updateQty('pista', 1)" class="w-7 h-7 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-gray-300">+</button>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex justify-between items-center">
+                    <div>
+                        <span class="block font-bold text-sm text-gray-100">FRONTSTAGE</span>
+                        <span class="text-xs text-emerald-400 font-black">R$ 80,00</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button onclick="updateQty('front', -1)" class="w-7 h-7 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-gray-300">-</button>
+                        <span id="qty-front" class="text-sm font-bold w-4 text-center">0</span>
+                        <button onclick="updateQty('front', 1)" class="w-7 h-7 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-gray-300">+</button>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex justify-between items-center">
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-bold text-sm text-gray-100">BACKSTAGE</span>
+                            <span class="bg-red-500/20 text-red-400 text-[8px] font-black uppercase px-1.5 py-0.5 rounded">Últimos</span>
+                        </div>
+                        <span class="text-xs text-emerald-400 font-black">R$ 180,00</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button onclick="updateQty('back', -1)" class="w-7 h-7 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-gray-300">-</button>
+                        <span id="qty-back" class="text-sm font-bold w-4 text-center">0</span>
+                        <button onclick="updateQty('back', 1)" class="w-7 h-7 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-gray-300">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-4 mt-2 flex flex-col gap-4">
+                <div class="flex justify-between items-center">
+                    <span class="text-xs text-gray-400 font-medium">Valor Total:</span>
+                    <span id="total-price" class="text-xl font-black text-white">R$ 0,00</span>
+                </div>
+                <button onclick="finalizePurchase()" class="w-full bg-emerald-400 text-black font-black text-sm uppercase tracking-wider py-4 rounded-xl shadow-lg shadow-emerald-500/10 transition active:scale-95">
+                    Ir para o Pagamento Instantâneo
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="global-player"></audio>
+
+    <script>
+        // Lógica de Estado do Carrinho/Checkout
+        const prices = { pista: 80, front: 150, back: 300 };
+        const cart = { pista: 0, front: 0, back: 0 };
+        
+        const modal = document.getElementById('checkout-modal');
+        const modalBody = modal.querySelector('div');
+        const audioPlayer = document.getElementById('global-player');
+        let activeAudioBtn = null;
+
+        // Controladores de abertura e fechamento do Modal de Compra
+        function openCheckout() {
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modalBody.classList.remove('translate-y-10');
+            document.body.style.overflow = 'hidden'; // Trava a rolagem do fundo
+        }
+
+        function closeCheckout() {
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modalBody.classList.add('translate-y-10');
+            document.body.style.overflow = '';
+        }
+
+        // Atualização reativa de quantidades e valores
+        function updateQty(sector, change) {
+            const newQty = cart[sector] + change;
+            if (newQty >= 0 && newQty <= 5) { // Limite máximo de 5 ingressos por CPF
+                cart[sector] = newQty;
+                document.getElementById(`qty-${sector}`).innerText = newQty;
+                calculateTotal();
+            }
+        }
+
+        function calculateTotal() {
+            const total = (cart.pista * prices.pista) + (cart.front * prices.front) + (cart.back * prices.back);
+            document.getElementById('total-price').innerText = `R$ ${total.toFixed(2).replace('.', ',')}`;
+        }
+
+        // Simulação do clique final
+        function finalizePurchase() {
+            const total = (cart.pista * prices.pista) + (cart.front * prices.front) + (cart.back * prices.back);
+            if (total === 0) {
+                alert('Por favor, selecione pelo menos 1 ingresso antes de prosseguir.');
+                return;
+            }
+            alert(`Processando compra no valor de R$ ${total.toFixed(2)}...\nRedirecionando para a chave Pix de segurança.`);
+            closeCheckout();
+        }
+
+        // Lógica do Mini-Player de Áudio nos Cards dos DJs
+        function previewAudio(btn, url) {
+            if (audioPlayer.src === url && !audioPlayer.paused) {
+                audioPlayer.pause();
+                btn.innerHTML = '<i class="fa-solid fa-play text-xs ml-0.5"></i>';
+                btn.classList.remove('bg-white', 'text-emerald-500');
+                btn.classList.add('bg-emerald-400', 'text-black');
+            } else {
+                if (activeAudioBtn) {
+                    activeAudioBtn.innerHTML = '<i class="fa-solid fa-play text-xs ml-0.5"></i>';
+                    activeAudioBtn.classList.remove('bg-white', 'text-emerald-500');
+                    activeAudioBtn.classList.add('bg-emerald-400', 'text-black');
+                }
+                audioPlayer.src = url;
+                audioPlayer.play().catch(() => { alert('Dê um clique na tela antes para liberar o áudio!'); });
+                btn.innerHTML = '<i class="fa-solid fa-pause text-xs"></i>';
+                btn.classList.remove('bg-emerald-400', 'text-black');
+                btn.classList.add('bg-white', 'text-emerald-500');
+                activeAudioBtn = btn;
+            }
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            alert('Sucesso! Seu e-mail foi cadastrado na lista VIP da Fractal Produções.');
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
